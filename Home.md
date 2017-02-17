@@ -1,5 +1,5 @@
 Welcome to the Sample-CRUD-Yii2 wiki!
-Infomation:
+
 * Homepage: [Homepage](http://www.yiiframework.com/)
 * Download: [Download](http://www.yiiframework.com/download/)
 * Documents: [Guide 2.0](http://www.yiiframework.com/doc-2.0/guide-index.html)
